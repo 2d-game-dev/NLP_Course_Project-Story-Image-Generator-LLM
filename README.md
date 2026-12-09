@@ -1,6 +1,6 @@
 # Illustrated Story Generator with Generative AI
 
-**NLP Course Project** — National Polytechnic University of Armenia (Natural Language Processing)
+**NLP Course Project**
 
 A system that automatically writes a short illustrated story from a few user inputs (theme, genre, characters, setting, point of view). A language model writes the story, an image model draws one picture per scene, and the program lays out text and pictures as a PDF book.
 
